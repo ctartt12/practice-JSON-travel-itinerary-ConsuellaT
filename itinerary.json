@@ -26,7 +26,7 @@
     {
         "location": "Orlando, FL",
         "arrivalDate": "2026-05-05",
-        "departureDate": "2026-05-05",
+        "departureDate": "2026-06-05",
         "activities": [
             {
                 "name": "Visit Walt Disney World",
@@ -41,7 +41,7 @@
     {
         "location": "Carribean Sea - Cozumel, Mexico",
         "arrivalDate": "2026-05-06",
-        "departureDate": "2026-05-06",
+        "departureDate": "2026-07-06",
         "activities": [
             {
                 "name": "Snorkeling at Palancar Reef",
@@ -56,7 +56,7 @@
     {
         "location": "Grand Cayman, Cayman Islands",
         "arrivalDate": "2026-05-07",
-        "departureDate": "2026-05-07",
+        "departureDate": "2026-08-07",
         "activities": [
             {
                 "name": "Swim with Stingrays at Stingray City",
@@ -71,7 +71,7 @@
     {
         "location": "Miami, FL",
         "arrivalDate": "2026-05-08",
-        "departureDate": "2026-05-08",
+        "departureDate": "2026-09-08",
         "activities": [
             {
                 "name": "Disembark and Return Home",
