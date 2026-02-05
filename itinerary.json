@@ -1,0 +1,81 @@
+{
+    "tripName": "Royal Caribbean Cruise",
+    "travelers": {
+        "name": "Epps Family",
+        "contact": "epps.family@email.com",
+        "phone": "314123-5468"
+    }
+}
+}, 
+"destinations": [
+    {
+        "location": "Miami, FL",
+        "arrivalDate": "2026-05-04",
+        "departureDate": "2026-05-04",
+        "activities": [
+            {
+                "name": "Check-in at PortMiami",
+                "time": "12:00 PM"
+            },
+            {
+                "name": "Board the Royal Caribbean Cruise Ship",
+                "time": "2:00 PM"
+            }
+        ]
+    },
+    {
+        "location": "Orlando, FL",
+        "arrivalDate": "2026-05-05",
+        "departureDate": "2026-05-05",
+        "activities": [
+            {
+                "name": "Visit Walt Disney World",
+                "time": "10:00 AM"
+            },
+            {
+                "name": "Lunch at Joe's Stone Crab",
+                "time": "1:00 PM"
+            }
+        ]
+    },
+    {
+        "location": "Carribean Sea - Cozumel, Mexico",
+        "arrivalDate": "2026-05-06",
+        "departureDate": "2026-05-06",
+        "activities": [
+            {
+                "name": "Snorkeling at Palancar Reef",
+                "time": "9:00 AM"
+            },
+            {
+                "name": "Explore the casino",
+                "time": "2:00 PM"
+            }
+        ]
+    },
+    {
+        "location": "Grand Cayman, Cayman Islands",
+        "arrivalDate": "2026-05-07",
+        "departureDate": "2026-05-07",
+        "activities": [
+            {
+                "name": "Swim with Stingrays at Stingray City",
+                "time": "11:00 AM"
+            },
+            {
+                "name": "Relax on Seven Mile Beach",
+                "time": "3:00 PM"
+            }
+        ]
+    },
+    {
+        "location": "Miami, FL",
+        "arrivalDate": "2026-05-08",
+        "departureDate": "2026-05-08",
+        "activities": [
+            {
+                "name": "Disembark and Return Home",
+                "time": "8:00 AM"
+            }
+        ]
+    }
