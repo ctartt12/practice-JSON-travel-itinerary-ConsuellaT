@@ -78,4 +78,19 @@
                 "time": "8:00 AM"
             }
         ]
+    },
+    {
+  "location": "Nassau, Bahamas",
+  "arrivalDate": "2026-05-09",
+  "departureDate": "2026-05-09",
+  "activities": [
+    {
+      "title": "Visit Atlantis Resort",
+      "time": "10:00 AM"
+    },
+    {
+      "title": "Snorkeling at Blue Lagoon Island",
+      "time": "2:00 PM"
     }
+  ]
+}
